@@ -32,6 +32,7 @@ I am an Associate Professor of Econometrics in the Department of Statistical Sci
 <!---
 ## Articles (peer-reviewed)
 -->
+- **A Bayesian model to assess spillover effects of unconventional monetary policies** (Forthcoming) with S. Guha and T. Makinen. _Journal of the Royal Statistical Society: Series C (Applied Statistics)_.
 - **Propensity score with factor loadings: evaluating the effect of the Paris Agreement on the returns of European stocks** (Forthcoming) with A. Forino and G. Morelli. _Journal of the Royal Statistical Society: Series A (Statistics in Society)_.
 - **A joint Bayesian framework for causal inference and bipartite matching for record linkage** (2022) with S. Guha and J. Reiter. _Bayesian Analysis_. Vol. 17.
 - **Causal analysis of central bank holdings of corporate bonds under interference** (2022) with T. Makinen, F. Li, and A. Silvestrini. _Economic Modelling_. Vol. 113.
