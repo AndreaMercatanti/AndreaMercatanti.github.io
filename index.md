@@ -32,7 +32,6 @@ I am an Associate Professor of Econometrics in the Department of Statistical Sci
 <!---
 ## Articles (peer-reviewed)
 -->
-
 - **Propensity score with factor loadings: evaluating the effect of the Paris Agreement on the returns of European stocks** (Forthcoming) with A. Forino and G. Morelli. _Journal of the Royal Statistical Society: Series A (Statistics in Society)_.
 - **A joint Bayesian framework for causal inference and bipartite matching for record linkage** (2022) with S. Guha and J. Reiter. _Bayesian Analysis_. Vol. 17.
 - **Assessing Causal Effects in a longitudinal observational study with “truncated” outcomes due to unemployment and nonignorable missing data** (2022) with M. Bia and A. Mattei. _Journal of Business and Economic Statistics_. Vol. 40.
