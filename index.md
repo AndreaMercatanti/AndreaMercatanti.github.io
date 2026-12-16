@@ -48,7 +48,7 @@ I am an Associate Professor of Econometrics in the Department of Statistical Sci
 - **Assessing Causal Effects in a longitudinal observational study with “truncated” outcomes due to unemployment and nonignorable missing data** (2022) with M. Bia and A. Mattei. _Journal of Business and Economic Statistics_. Vol. 40.
 - **A Regression Discontinuity Design for ordinal running variables: evaluating Central Bank purchases of corporate bonds** (2021) with F. Li, T. Makinen, and A. Silvestrini. _The Annals of Applied Statistics_. Vol. 15.
 - **Identifying types in contest experiments** (2021) with F. Fallucchi and J. Niederreiter. _International Journal of Game Theory_. Vol. 5.
-- 
+
 <!--
 - **Retrospective causal inference via elapsed time-weighted matrix completion, with an evaluation of the effect of the Schengen Area on the labour market of border regions** (2021) with A. Albanese, F. Li, and J. Poulos. _IZA, Institute of Labor Economics, Discussion papers series, n. 14472_.
 -->
@@ -71,7 +71,7 @@ Statistics_, Vol. 55.
 -->
 
 - **Analyzing a randomized experiment with imperfect compliance and ignorable conditions for missing data: theoretical and computational issues** (2004) _Computational Statistics and Data Analysis_, Vol. 46.
-- 
+
 <!--
 - **Missing data and causal inference in natural experiments** (2004) in _Strategie metodologiche per lo studio della transizione Università – lavoro_ (in Italian), E. Aureli Cutillo editor, CLEUP, pp 271-278.
 - **Effects of the use of debit and credit cards on Italian families liquidity: an empirical evaluation** (2002) _Italian Journal of Applied Statistics_, Vol. 14.
