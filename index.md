@@ -23,7 +23,7 @@ I am an Associate Professor of Econometrics in the Department of Statistical Sci
 - 2000-04: Postdoc position in Statistics at the Dep.t of Statistics and Applied Mathematics, University of Pisa, Italy.
 -->
   
-# Current teaching
+# Teaching
 - 2023-present: Applied Econometrics; course for the Master degree in _Statistical Methods and Applications_; Sapienza University of Rome, Italy.
 - 2022-present: Econometrics; course for the Bachelor degrees in _Statistics, Economics and Society_, and in _Statistics, Economics, Finance and Insurance_; Sapienza University of Rome, Italy.
 
